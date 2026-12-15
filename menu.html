@@ -1857,8 +1857,15 @@ upd();})();
     show(b.dataset.menuFilter, true);
     history.replaceState(null, '', '#' + b.dataset.menuFilter);
   }));
+  const isVisible = slug => {
+    const button = Array.from(btns).find(b => b.dataset.menuFilter === slug);
+    const panel = Array.from(panels).find(p => p.dataset.menuCategory === slug);
+    return !!button && !!panel && !button.hasAttribute('data-hide') && !panel.hasAttribute('data-hide');
+  };
   const h = location.hash.slice(1);
-  if (h) show(h, false);
+  const firstVisible = Array.from(btns).find(b => isVisible(b.dataset.menuFilter));
+  if (isVisible(h)) show(h, false);
+  else if (firstVisible) show(firstVisible.dataset.menuFilter, false);
 })();
 </script>
 </body></html>
