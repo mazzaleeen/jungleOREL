@@ -20,6 +20,12 @@
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css?v=20261106">
+<style>
+/* Меню ресторана: показываем фотографии блюд целиком на всех экранах. */
+.menu-page .menu-category[data-menu-category] .dish-card__photo img {
+  object-fit: contain;
+}
+</style>
 </head>
 <body class="menu-page">
 
@@ -111,7 +117,8 @@
 <div id="menuAnchor" aria-hidden="true"></div>
 <nav class="menu-filters" id="menuFilters" aria-label="Разделы меню">
   <div class="menu-filters__inner">
-      <button class="menu-filter active" type="button" data-menu-filter="osennee-menyu" data-hide="">Осеннее меню</button>
+      <button class="menu-filter active" type="button" data-menu-filter="zimnee-menyu">Зимнее меню</button>
+      <button class="menu-filter" type="button" data-menu-filter="osennee-menyu" data-hide="">Осеннее меню</button>
       <button class="menu-filter" type="button" data-menu-filter="detskoe-menyu">Детское меню</button>
       <button class="menu-filter" type="button" data-menu-filter="holodnye-zakuski">Холодные закуски</button>
       <button class="menu-filter" type="button" data-menu-filter="goryachie-zakuski">Горячие закуски</button>
@@ -132,7 +139,122 @@
 
 <section class="category menu-section" style="background:var(--bg);padding-top:36px">
 <div class="container">
-  <div class="menu-category active" data-menu-category="osennee-menyu" id="osennee-menyu" data-hide="">
+  <div class="menu-category active" data-menu-category="zimnee-menyu" id="zimnee-menyu">
+    <h2 class="menu-category__title">Зимнее меню</h2>
+    <div class="menu-grid">
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-raf-zimniy.webp" alt="Раф «Имбирный пряник»" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Раф «Имбирный пряник»</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">270 ₽</span>
+            <span class="dish-card__weight">250 мл</span>
+          </div>
+          <p class="dish-card__desc">Кофе зерновой, сливки 10%, сироп «Имбирный пряник»</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-raf-zimniy.webp" alt="Раф «Халва»" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Раф «Халва»</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">290 ₽</span>
+            <span class="dish-card__weight">250 мл</span>
+          </div>
+          <p class="dish-card__desc">Кофе зерновой, сливки 10%, топпинг «Халва», халва</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-goryachiy-shokolad-s-marshmellou.webp" alt="Горячий шоколад с маршмеллоу" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Горячий шоколад с маршмеллоу</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">280 ₽</span>
+            <span class="dish-card__weight">250 мл</span>
+          </div>
+          <p class="dish-card__desc">Смесь сухая «Тёмный шоколад», молоко, маршмеллоу</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-punsh-slivovyy-s-pryanostyami.webp" alt="Пунш «Сливовый с пряностями»" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Пунш «Сливовый с пряностями»</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">290 ₽</span>
+            <span class="dish-card__weight">800 мл</span>
+          </div>
+          <p class="dish-card__desc">Чай «Ассам», натуральная основа «Слива», сок лимона, сироп «Малина», палочка корицы</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-punsh-klyukvennyy.webp" alt="Пунш «Клюквенный»" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Пунш «Клюквенный»</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">290 ₽</span>
+            <span class="dish-card__weight">800 мл</span>
+          </div>
+          <p class="dish-card__desc">Чай «Ассам», натуральная основа «Клюква», сок лимона, клюква с/м, бадьян</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-miks-iz-yablok-i-dolek-iz-morkovi.webp" alt="Микс из яблок и долек из моркови" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Микс из яблок и долек из моркови</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">190 ₽</span>
+            <span class="dish-card__weight">200 г</span>
+          </div>
+          <p class="dish-card__desc">Яблоко, морковь</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-tushenye-syrniki.webp" alt="Тушёные сырники" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Тушёные сырники</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">410 ₽</span>
+            <span class="dish-card__weight">250 г</span>
+          </div>
+          <p class="dish-card__desc">Творог 9%, кокосовое молоко, сгущённое молоко, цукаты</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-kuritsa-v-bekone.webp" alt="Курица в беконе" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Курица в беконе</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">430 ₽</span>
+            <span class="dish-card__weight">220 г</span>
+          </div>
+          <p class="dish-card__desc">Филе куриной грудки, бекон с/к, картофельные дольки, томатный соус</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-skandinavskaya-zakuska-s-seldyu.webp" alt="Скандинавская закуска с сельдью" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Скандинавская закуска с сельдью</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">290 ₽</span>
+            <span class="dish-card__weight">155 г</span>
+          </div>
+          <p class="dish-card__desc">Яйцо куриное, лук маринованный, филе сельди, майонезная заправка</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__photo"><img src="images/menu/winter-tykvennyy-krem-sup-s-krevetkami-i-strachatelloy.webp" alt="Тыквенный крем-суп с креветками и страчателлой" loading="lazy" width="640" height="640"></div>
+        <div class="dish-card__body">
+          <h3 class="dish-card__title">Тыквенный крем-суп с креветками и страчателлой</h3>
+          <div class="dish-card__meta">
+            <span class="dish-card__price">320 ₽</span>
+            <span class="dish-card__weight">260 г</span>
+          </div>
+          <p class="dish-card__desc">Тыква, креветки тигровые, сыр страчателла, злаки микс, лук, морковь, картофель</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="menu-category" data-menu-category="osennee-menyu" id="osennee-menyu" data-hide="">
     <h2 class="menu-category__title">Осеннее меню</h2>
     <div class="menu-grid">
       <div class="dish-card">
